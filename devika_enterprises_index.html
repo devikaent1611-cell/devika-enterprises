@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Devika Enterprises — Industrial Suppliers & Services</title>
+  <style>
+    :root{--indigo:#4f46e5;--muted:#6b7280;--card:#ffffff;--bg:#f8fafc;--maxw:1000px}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial; margin:0; background:var(--bg); color:#0f172a; -webkit-font-smoothing:antialiased}
+    .container{max-width:var(--maxw);margin:0 auto;padding:28px}
+    header{background:#fff;border-bottom:1px solid #eef2ff;position:sticky;top:0;z-index:10}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 28px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:9999px;background:var(--indigo);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:20px}
+    .nav a{margin-left:14px;text-decoration:none;color:var(--muted)}
+    .cta{background:var(--indigo);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none}
+    main{padding:28px}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px}
+    @media(min-width:800px){.hero{grid-template-columns:1fr 420px}}
+    h1{font-size:28px;margin:0}
+    h2{font-size:32px;margin:0 0 10px 0}
+    p{margin:0 0 12px 0;color:var(--muted)}
+    .buttons a{display:inline-block;margin-right:8px;padding:10px 14px;border-radius:8px;text-decoration:none}
+    .primary{background:var(--indigo);color:#fff}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .services{display:grid;grid-template-columns:1fr;gap:12px;margin-top:18px}
+    @media(min-width:900px){.services{grid-template-columns:repeat(3,1fr)}}
+    .service-title{font-weight:600;margin-bottom:6px}
+    .grid-2{display:grid;grid-template-columns:1fr;gap:12px}
+    @media(min-width:900px){.grid-2{grid-template-columns:1fr 1fr}}
+    footer{margin-top:30px;padding:20px 0;color:#64748b;text-align:center}
+    ul.contact{list-style:none;padding:0;margin:0}
+    ul.contact li{margin-bottom:8px}
+    .small{font-size:13px;color:var(--muted)}
+    input,textarea{width:100%;padding:10px;border:1px solid #e6edf3;border-radius:8px;font-size:14px}
+    button{background:var(--indigo);color:#fff;padding:10px 12px;border-radius:8px;border:0;cursor:pointer}
+    a.map{display:inline-block;padding:8px 12px;border-radius:8px;border:1px solid #e6edf3;text-decoration:none;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">D</div>
+        <div>
+          <div style="font-weight:700">Devika Enterprises</div>
+          <div class="small">Silvassa, Dadra &amp; Nagar Haveli — Industrial Suppliers &amp; Services</div>
+        </div>
+      </div>
+
+      <div class="nav" style="display:flex;align-items:center">
+        <nav class="small" aria-label="Main navigation">
+          <a href="#services">Services</a>
+          <a href="#about" style="margin-left:12px">About</a>
+          <a href="#contact" style="margin-left:12px">Contact</a>
+        </nav>
+        <a class="cta" href="tel:+917666413710" style="margin-left:16px">Call: 76664 13710</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h2>Your trusted partner for Industrial Supplies, Fabrication &amp; Labor</h2>
+        <p>Devika Enterprises provides high-quality electrical &amp; mechanical supplies, painting job work, fabrication services, and skilled labor supply across Silvassa and surrounding industrial areas.</p>
+
+        <div class="buttons" style="margin-top:14px">
+          <a class="primary" href="#contact">Get in touch</a>
+          <a href="#services" style="background:#fff;border:1px solid #e6edf3;color:var(--muted">View services</a>
+        </div>
+
+        <div style="margin-top:16px" class="small">
+          <div><strong>Email:</strong> <a href="mailto:devikaent1611@gmail.com">devikaent1611@gmail.com</a></div>
+          <div><strong>Phone:</strong> <a href="tel:+917666413710">76664 13710</a></div>
+          <div><strong>Address:</strong> Silvassa, Dadra &amp; Nagar Haveli, India — 396230</div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin-top:0">Quick Request</h3>
+        <p class="small">Send a short message and we'll get back to you.</p>
+
+        <form onsubmit="event.preventDefault(); window.location.href='mailto:devikaent1611@gmail.com?subject=Request from website&body='+encodeURIComponent('Name: '+document.getElementById('name').value+'\nEmail: '+document.getElementById('email').value+'\nPhone: '+document.getElementById('phone').value+'\nMessage: '+document.getElementById('msg').value);">
+          <input id="name" type="text" placeholder="Your name" required style="margin-top:10px"/>
+          <input id="email" type="email" placeholder="Your email" required style="margin-top:8px"/>
+          <input id="phone" type="tel" placeholder="Phone (optional)" style="margin-top:8px"/>
+          <textarea id="msg" placeholder="Brief message / requirement" rows="5" style="margin-top:8px"></textarea>
+          <div style="display:flex;gap:8px;margin-top:10px">
+            <button type="submit">Email Us</button>
+            <a href="tel:+917666413710" style="padding:10px 12px;border-radius:8px;border:1px solid #e6edf3;text-decoration:none;color:var(--muted);align-self:center">Call: 76664 13710</a>
+          </div>
+        </form>
+      </aside>
+    </section>
+
+    <section id="services" style="margin-top:28px">
+      <h3 style="margin-bottom:6px">Our Services</h3>
+      <p class="small">Comprehensive industrial solutions tailored to your needs.</p>
+
+      <div class="services">
+        <div class="card">
+          <div class="service-title">Industrial Electrical &amp; Mechanical Supplies</div>
+          <div class="small">Cables, switches, motors, pumps, bearings, fasteners, safety equipment, tools and more. Bulk &amp; urgent supplies available.</div>
+        </div>
+
+        <div class="card">
+          <div class="service-title">Painting Job Work</div>
+          <div class="small">Industrial machinery &amp; structural painting, protective coatings, factory interiors &amp; exteriors with quality finishes.</div>
+        </div>
+
+        <div class="card">
+          <div class="service-title">Fabrication Work</div>
+          <div class="small">MS &amp; SS fabrication: platforms, railings, supports, repairs and custom industrial structures crafted to specification.</div>
+        </div>
+
+        <div class="card">
+          <div class="service-title">Labor Supply Services</div>
+          <div class="small">Skilled and semi-skilled workers, welders, fitters, electricians and helpers for short-term or long-term contracts.</div>
+        </div>
+
+        <div class="card">
+          <div class="service-title">Repair &amp; Maintenance</div>
+          <div class="small">On-site repairs, routine maintenance support and emergency response to keep your operations running.</div>
+        </div>
+
+        <div class="card">
+          <div class="service-title">Custom Orders &amp; Procurement</div>
+          <div class="small">Sourcing and procurement of specific parts and materials based on your bill of materials (BOM).</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:28px">
+      <div class="card">
+        <h3 style="margin-top:0">About Devika Enterprises</h3>
+        <p class="small">Based in Silvassa (396230), Devika Enterprises focuses on delivering reliable industrial supplies and workforce solutions with a commitment to quality, timely delivery and customer satisfaction. Whether you need a single spare part, a fabrication job or a team of skilled workers, we aim to be your go-to partner.</p>
+
+        <div class="grid-2" style="margin-top:12px">
+          <div>
+            <div style="font-weight:600">Mission</div>
+            <div class="small" style="margin-top:6px">Deliver reliable, cost-effective industrial solutions with integrity and professionalism.</div>
+          </div>
+
+          <div>
+            <div style="font-weight:600">Values</div>
+            <div class="small" style="margin-top:6px">Quality. Reliability. Customer Satisfaction. Timely Delivery.</div>
+          </div>
+
+          <div>
+            <div style="font-weight:600">Coverage</div>
+            <div class="small" style="margin-top:6px">Silvassa and industrial zones nearby — open to larger regional supply agreements.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h3>Contact</h3>
+      <div class="grid-2" style="margin-top:12px">
+        <div class="card">
+          <h4 style="margin-top:0">Get in touch</h4>
+          <p class="small" style="margin-top:6px">For quotations, procurement or staffing requests, contact us directly.</p>
+
+          <ul class="contact" style="margin-top:12px">
+            <li><strong>Phone:</strong> <a href="tel:+917666413710">76664 13710</a></li>
+            <li><strong>Email:</strong> <a href="mailto:devikaent1611@gmail.com">devikaent1611@gmail.com</a></li>
+            <li><strong>Address:</strong> Silvassa, Dadra &amp; Nagar Haveli, India - 396230</li>
+          </ul>
+
+          <div style="margin-top:12px">
+            <a class="map" target="_blank" rel="noreferrer" href="https://www.google.com/maps/search/Silvassa+396230">Open in Maps</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h4 style="margin-top:0">Business Hours</h4>
+          <p class="small" style="margin-top:6px">Monday – Saturday: 9:00 AM to 7:00 PM<br/>Sunday: Closed</p>
+
+          <div style="margin-top:12px">
+            <div style="font-weight:600" class="small">Request a Quote</div>
+            <div class="small" style="margin-top:6px">Email us your list or call for immediate assistance.</div>
+            <a class="primary" href="mailto:devikaent1611@gmail.com?subject=Request for Quote" style="display:inline-block;margin-top:10px;text-decoration:none">Email for Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Devika Enterprises — Industrial Supplies &amp; Services • Silvassa (396230)
+    </footer>
+  </main>
+</body>
+</html>
